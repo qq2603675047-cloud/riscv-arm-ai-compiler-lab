@@ -1,0 +1,43 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model weights & datasets
+01_quant_and_import/models/
+01_quant_and_import/gguf/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.npy
+*.vmfb
+
+# External cloned repos
+03_iree_riscv_deploy/llama.cpp/
+
+# Build directories & compiler artifacts
+build/
+**/build/
+**/build-rv64/
+**/out_rvv/
+**/out_neon/
+**/out_sve2/
+**/rv2_sources/
+**/rv2_dispatches/
+*.o
+*.a
+*.so
+*.s
+*.ll
+*.bc
+lessons/lesson01_mlir_rvv/bench_scalar
+lessons/lesson01_mlir_rvv/bench_rvv
+
+# OS / Editor
+.DS_Store
+.vscode/
+*.swp
